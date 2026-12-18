@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- stylized fighter jet seen from behind/above, cyan on deep space -->
+    <path
+        android:fillColor="#37D5F5"
+        android:pathData="M54,18 L60,44 L84,66 L85,74 L60,68 L58,84 L64,92 L64,97 L54,94 L44,97 L44,92 L50,84 L48,68 L23,74 L24,66 L48,44 Z" />
+    <path
+        android:fillColor="#FFC44D"
+        android:pathData="M54,78 L59,90 L54,104 L49,90 Z" />
+    <path
+        android:fillColor="#BDEFFF"
+        android:pathData="M54,30 L57.5,46 L50.5,46 Z" />
+</vector>
